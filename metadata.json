@@ -1,0 +1,6 @@
+{
+  "name": "키워드 스피드 퀴즈",
+  "description": "참가자가 자신에 관한 키워드 3~5개를 입력하면 진행자가 키워드만 보고 주인공을 맞추는 실시간 스피드 퀴즈 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
